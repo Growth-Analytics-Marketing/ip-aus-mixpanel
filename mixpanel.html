@@ -7,6 +7,10 @@
 //  GAM Test 3ace1ac9fa53d077559850df9a2c5d78
 mixpanel.init('xxx', {
     debug: true,    // enable debug log in console
+    persistence: {
+      cookie: { domain: ".ipaustralia.gov.au" // Track across subdomains},
+      localStorage: true
+    }
     autocapture: {
       click: true,
       input: true,
@@ -27,5 +31,16 @@ mixpanel.init('xxx', {
     record_min_ms: 0,
     record_canvas: false,
 });
+
+  // Capture cross-domain referrer from URL parameter
+  const urlParams = new URLSearchParams(window.location.search);
+  const mpReferrer = urlParams.get('mp_referrer');
+
+  if (mpReferrer) {
+    mixpanel.register({
+      $referrer: mpReferrer,
+      $referring_domain: new URL(mpReferrer).hostname
+    });
+  }
 </script>
 
