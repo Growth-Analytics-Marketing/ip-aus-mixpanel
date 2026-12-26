@@ -25,4 +25,8 @@ This project requires the following analytics tracking features:
 
 ---
 
-For implementation, ensure all analytics events are sent in a privacy-conscious manner and comply with relevant data protection regulations (e.g., GDPR, CCPA). 
+For implementation, ensure all analytics events are sent in a privacy-conscious manner and comply with relevant data protection regulations (e.g., GDPR, CCPA).
+
+## Resources
+
+Maintained by [Growth Analytics Marketing](https://www.growthanalyticsmarketing.com/partners/mixpanel) and [Vendo](https://vendodata.com/integrations/mixpanel).
